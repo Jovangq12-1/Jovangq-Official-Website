@@ -1,4 +1,4 @@
-h1, p {
+body {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -6,7 +6,5 @@ h1, p {
     min-height: 100vh;
     margin: 0;
     text-align: center;
-}
-body{
     background-color: #00BFFF;
 }
